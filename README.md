@@ -4,7 +4,7 @@ I build small, functional AI tools — prompt engineering utilities, decision
 apps, and custom assistants — using free tools end to end. Below are five
 projects built around the CO-STAR prompt framework and practical GenAI
 tooling.
-
+🔗 **[View the full portfolio landing page →](https://atlasdes.github.io/AI-Prompt-Engineering-Portfolio/)**
 ## 🛠️ Projects
 
 ### [CO-STAR Prompt Builder](https://github.com/AtlasDes/costar-prompt-builder)
